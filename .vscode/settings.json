@@ -1,0 +1,5 @@
+{
+    // VS Code Python extension setting
+    // Adds the "apps" folder to Python analysis paths so imports like "from apps.products.models import Product" are recognized.
+    "python.analysis.extraPaths": ["./apps"]
+}

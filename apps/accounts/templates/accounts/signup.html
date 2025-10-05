@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Sign up</h2>
+
+<!-- Description:
+1. Displays a signup form using Django's form rendering (`form.as_p`).
+2. Uses POST method with CSRF token for security.
+3. Submit button triggers account creation.
+4. Can include username, email, and password fields as defined in `CustomUserCreationForm`. -->
+
+<form method="post" action="">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Sign Up</button>
+</form>
+{% endblock %}
